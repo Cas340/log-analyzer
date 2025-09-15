@@ -1,4 +1,4 @@
-# 🔍 Log Analyzer (Cybersecurity Portfolio Project)
+# 🔍 Log Analyzer
 
 ## 📌 Overview
 This project is a **Python-based log analyzer** that scans login events to detect suspicious activity.
@@ -93,3 +93,4 @@ This project demonstrates practical skills in:
 - Log monitoring
 - Threat detection
 - Python scripting for cybersecurity
+
