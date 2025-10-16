@@ -1,15 +1,15 @@
-# 🔍 Log Analyzer
+#  Log Analyzer
 
-## 📌 Overview
+##  Overview
 This project is a **Python-based log analyzer** that scans login events to detect suspicious activity.
 It identifies:
-- 🚨 **Brute-force attempts** — many failed logins from the same IP.  
-- 🚨 **Targeted usernames** — repeated failures against the same user account.  
-- ⚠️ **Suspicious successes** — accounts that succeed shortly after multiple failures (possible compromise).  
+-  **Brute-force attempts** — many failed logins from the same IP.  
+-  **Targeted usernames** — repeated failures against the same user account.  
+-  **Suspicious successes** — accounts that succeed shortly after multiple failures (possible compromise).  
 
 ---
 
-## 🎢 Purpose & Reasoning
+##  Purpose & Reasoning
 - **Purpose**: To simulate how defenders detect unauthorized login attempts in real-world systems.  
 - **Reasoning**: Authentication logs are one of the first places security teams check when investigating breaches. This project applies Python to replicate that process.  
 - **Benefits**:
@@ -19,7 +19,7 @@ It identifies:
 
 ---
 
-## ⚙️ How It Works
+##  How It Works
 1. Reads a log file (`sample_logs.txt`).  
 2. Uses regex to parse each entry (timestamp, IP, user, result).  
 3. Tracks failed attempts within a time window.  
@@ -28,7 +28,7 @@ It identifies:
 
 ---
 
-## 💻 Example Usage
+##  Example Usage
 Run the analyzer from the terminal:
 ```bash
 python analyzer.py
@@ -43,19 +43,19 @@ python analyzer.py sample_logs.txt --threshold 4 --window 120
 
 ---
 
-## 📊 Example Output
+##  Example Output
 ```
 === SUMMARY ===
 File: sample_logs.txt
 Failed login threshold: 4 in 120s window
 
-🚨 Suspected brute-force by IP:
+ Suspected brute-force by IP:
   - 203.0.113.77 (total fails: 4)
 
-🚨 Suspected targeted usernames:
+ Suspected targeted usernames:
   - guest (total fails: 4)
 
-⚠️ Success after multiple rapid failures (possible compromise):
+ Success after multiple rapid failures (possible compromise):
   - 2025-09-14 09:06:40 user=root ip=192.168.1.33 (recent fails: 3)
   - 2025-09-14 09:10:45 user=guest ip=192.168.1.50 (recent fails: 4)
 
@@ -71,7 +71,7 @@ Failed logins by user:
 
 ---
 
-## 🖼️ Screenshot (optional)
+##  Screenshot (optional)
 If you add `screenshot.png` to this folder, this will render it in the README:
 ```markdown
 ![Example Output](screenshot.png)
@@ -79,7 +79,7 @@ If you add `screenshot.png` to this folder, this will render it in the README:
 
 ---
 
-## 🕎 Future Enhancements
+##  Future Enhancements
 - Export results to CSV/JSON for reporting.  
 - Add color-coded output for better visibility.  
 - Adapt parser for real system logs (Linux auth logs, Windows Security logs).  
@@ -87,10 +87,11 @@ If you add `screenshot.png` to this folder, this will render it in the README:
 
 ---
 
-## 🌀 Cybersecurity Relevance
+##  Cybersecurity Relevance
 Authentication security is the **first line of defense**.  
 This project demonstrates practical skills in:
 - Log monitoring
 - Threat detection
 - Python scripting for cybersecurity
+
 
